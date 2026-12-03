@@ -1,0 +1,29 @@
+{
+  "name": "bases",
+  "version": "1.0.0",
+  "description": "Inicio con el Framework de Express",
+  "main": "app.js",
+  "scripts": {
+    "test": "run dev",
+    "dev": "nodemon app.js"
+  },
+  "author": "Karen Coronel",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-ejs-layouts": "^2.5.1",
+    "method-override": "^3.0.0",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.14.0",
+    "nodemon": "^3.1.9",
+    "path": "^0.12.7",
+    "sequelize": "^6.37.7"
+  },
+  "overrides": {
+    "sequelize": {
+      "uuid": "11.1.1"
+    }
+  }
+}
